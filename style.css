@@ -1,0 +1,112 @@
+body {
+  font-family: Georgia, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+  min-height: 100vh;
+  /*background: linear-gradient(to bottom right, purple, rgb(223, 97, 223), rgb(236, 171, 252), violet, rgb(223, 97, 223), purple);*/
+  background: linear-gradient(to bottom right, rgb(94, 0, 94), rgb(142, 1, 142), rgb(173, 2, 173), rgb(197, 4, 197), rgb(212, 116, 212), rgb(197, 4, 197), rgb(173, 2, 173), rgb(142, 1, 142), rgb(94, 0, 94));
+}
+
+#text-input-form {
+  height: 50vh;
+  width: 400px;
+  padding: 40px 30px;
+  border-radius: 12px;
+  border: 3px solid #ff74c9;
+  background: rgba(66, 4, 99, 0.62);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.455);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+#text-input-form h1 {
+  margin: auto;
+  margin-bottom: 16px;
+}
+/*
+#text-input-form button {
+  font-size: 1rem;
+  margin-top: 7px;
+  padding: 8px 16px;
+  font-family: arial;
+  background-color: #420463f3;
+  color: rgba(245, 245, 245, 0.901);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  font-weight: bold;
+}
+
+#text-input-form button:hover {
+  background-color: #420463;
+  box-shadow: 0 0 6px 0px pink;
+  
+  transform: scale(1.1);
+}
+
+#text-input-form button:active{
+  background-color: #42046374;
+}
+*/
+
+#convert-btn {
+  font-size: 1rem;
+  margin-top: 7px;
+  padding: 8px 16px;
+  font-family: arial;
+  background-color: #420463f3;
+  color: rgba(245, 245, 245, 0.901);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+   /* Initial faint glow */
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  font-weight: bold;
+}
+
+#convert-btn:hover {
+  background-color: #420463;
+  box-shadow: 0 0 6px 0px pink;
+  /* box-shadow: 0 0 30px 5px pink; Increases the glow intensity and spread */
+  transform: scale(1.1);
+}
+
+#convert-btn:active{
+  background-color: #42046374;
+}
+
+#text-message-container {
+  position: relative;
+  width: 95%;
+  height: 75%;
+  margin: 0 auto;
+}
+
+#word-count,
+#character-count {
+  margin-top: 1px;
+  margin-bottom: 0px;
+  text-align: right;
+  color: rgba(233, 232, 232, 0.514);
+  font-size: 0.82rem;
+  font-family: 'Times New Roman';
+  pointer-events: none; /*prevents clicking on it*/
+}
+
+
+#text-message {
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  border-radius: 8px;
+  background-color: rgba(235, 233, 233, 0.976);
+  box-sizing: border-box;
+}

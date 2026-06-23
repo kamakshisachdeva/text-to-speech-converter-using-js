@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text to Speech Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div>
+    <form id="text-input-form">
+      <h1>Text to Speech Converter</h1>
+
+      <div id="text-message-container">
+      <textarea id="text-message" type="textbox" placeholder="Enter Text" maxlength="1000"></textarea>
+      <!-- <p id="word-count">Word(0/1000)</p> -->
+      <p id="character-count">Character: 0</p>
+      </div>
+
+    </form>
+
+    <button id="convert-btn" type="button">Convert</button>
+  </div>
+  <br>
+
+  <script src="index.js"></script>
+</body>
+</html>
